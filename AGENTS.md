@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Prepare external-app source deliveries in `/tmp`, leaving the Lovable runtime untouched, because this task targets the user's existing application rather than a migration.
